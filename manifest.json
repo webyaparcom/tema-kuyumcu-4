@@ -1,7 +1,7 @@
 {
-  "name": "Atlas Kuyumculuk",
-  "short_name": "Atlas Kuyumc",
-  "description": "Atlas Kuyumculuk: Ankara Kızılay merkezli dört şubede altın alım-satım, takı tamiri, ölçü ayarı, özel tasarım ve kurumsal hediye. Demo site, içerik kurgusaldır.",
+  "name": "Cevdet Mücevherat",
+  "short_name": "Cevdet Mücev",
+  "description": "Cevdet Mücevherat: Ankara Kızılay merkezli dört şubede altın alım-satım, takı tamiri, ölçü ayarı, özel tasarım ve kurumsal hediye. Demo site, içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

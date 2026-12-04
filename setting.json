@@ -2,9 +2,9 @@
   "order": false,
   "user": false,
   "description": {
-    "tr": "Atlas Kuyumculuk: Ankara Kızılay merkezli dört şubede altın alım-satım, takı tamiri, ölçü ayarı, özel tasarım ve kurumsal hediye. Demo site, içerik kurgusaldır.",
-    "en": "Atlas Kuyumculuk: gold trading, jewellery repair, resizing, custom design and corporate gifts in four branches centred on Kizilay, Ankara. Demo site, fictional content.",
-    "ar": "Atlas Kuyumculuk: تجارة الذهب وتصليح المجوهرات وتعديل المقاس والتصميم الخاص وهدايا الشركات في أربعة فروع مركزها كيزيلاي بأنقرة. موقع تجريبي ومحتوى افتراضي."
+    "tr": "Cevdet Mücevherat: Ankara Kızılay merkezli dört şubede altın alım-satım, takı tamiri, ölçü ayarı, özel tasarım ve kurumsal hediye. Demo site, içerik kurgusaldır.",
+    "en": "Cevdet Mücevherat: gold trading, jewellery repair, resizing, custom design and corporate gifts in four branches centred on Kizilay, Ankara. Demo site, fictional content.",
+    "ar": "Cevdet Mücevherat: تجارة الذهب وتصليح المجوهرات وتعديل المقاس والتصميم الخاص وهدايا الشركات في أربعة فروع مركزها كيزيلاي بأنقرة. موقع تجريبي ومحتوى افتراضي."
   },
   "keyword": {
     "tr": "kuyumcu Ankara, Kızılay kuyumcu, altın alım satım, takı tamiri, kurumsal hediye",
@@ -12,7 +12,7 @@
     "ar": "صائغ أنقرة، كيزيلاي، تجارة الذهب، تصليح المجوهرات، هدايا الشركات"
   },
   "category": "Kurumsal",
-  "name": "Atlas Kuyumculuk",
+  "name": "Cevdet Mücevherat",
   "domain": "kuyumcu-4.webyapar.com",
   "langs": {
     "tr": true,
