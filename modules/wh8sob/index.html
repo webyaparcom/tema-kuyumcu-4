@@ -1,0 +1,38 @@
+<section class="modulex-hm"{{hmkimlik}} aria-labelledby="modulex-hm-{{id}}-b">
+  <div class="modulex-hm-ic">
+    <div class="modulex-hm-bas"><h2 class="modulex-hm-h2" id="modulex-hm-{{id}}-b">{{hmbaslik}}</h2>{{hmmetin}}</div>
+    <ul class="modulex-hm-liste">{{hmsatir}}</ul>
+  </div>
+</section>
+
+<style>
+  .modulex-hm { box-sizing: border-box; width: 100%; background: --zemin--; color: --yazi--; font-size: 17px; line-height: 1.6; font-family: var(--mx-font-sans, inherit); padding-block: clamp(72px, 9vw, 148px); overflow: clip; }
+  .modulex-hm *, .modulex-hm *::before, .modulex-hm *::after { box-sizing: border-box; }
+  /* ham/css.css «*» kuralı kalıtımı keser — modül içinde boyut, ağırlık ve satır üstten gelsin */
+  .modulex-hm :where(*) { font-size: inherit; font-weight: inherit; line-height: inherit; font-family: inherit; letter-spacing: inherit; }
+  .modulex-hm :where(h2, h3, p, ul, ol, li, figure, figcaption) { margin: 0; padding: 0; }
+  .modulex-hm :where(ul, ol) { list-style: none; }
+  .modulex-hm :where(a) { color: inherit; text-decoration: none; }
+  .modulex-hm :where(a):focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }
+  .modulex-hm-ic { width: 100%; max-width: --max--; margin-inline: auto; padding-inline: clamp(20px, 4vw, 56px); }
+  .modulex-hm-h2 { font-family: var(--mx-font-heading, inherit); font-size: clamp(32px, 4.2vw, 60px); font-weight: 600; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; overflow-wrap: normal; hyphens: none; }
+  :is([lang="ar"], [lang="fa"], [lang="he"], [lang="ur"]) .modulex-hm :is(h2, h3) { letter-spacing: 0; line-height: 1.4; }
+  .modulex-hm-h2 { font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; letter-spacing: -0.02em; }
+  .modulex-hm-bas { display: flex; flex-wrap: wrap; gap: 8px 40px; justify-content: space-between; align-items: baseline; padding-block-end: clamp(28px, 3.4vw, 52px); }
+  .modulex-hm-metin { max-width: 44ch; color: --soluk--; }
+  .modulex-hm-satir { position: relative; display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 8px clamp(24px, 4vw, 72px); align-items: center; padding-block: clamp(20px, 2.1vw, 34px); border-block-start: 1px solid --cizgi--; }
+  .modulex-hm-satir:last-child { border-block-end: 1px solid --cizgi--; }
+  .modulex-hm-ad { font-family: var(--mx-font-heading, inherit); font-size: clamp(29px, 4.5vw, 66px); font-weight: 600; line-height: 1.16; letter-spacing: -0.035em; overflow-wrap: normal; hyphens: none; }
+  .modulex-hm-ad span { display: inline-block; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.2s ease; }
+  .modulex-hm-bag::after { content: ""; position: absolute; inset: 0; }
+  .modulex-hm-satir:hover .modulex-hm-bag span { color: --vurgu--; transform: translateX(14px); }
+  [dir="rtl"] .modulex-hm-satir:hover .modulex-hm-bag span { transform: translateX(-14px); }
+  .modulex-hm-not { color: --soluk--; }
+  @media (max-width: 768px) {
+    .modulex-hm-satir { grid-template-columns: minmax(0, 1fr); padding-block: 22px; }
+    .modulex-hm-not { font-size: 16px; max-width: 46ch; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .modulex-hm *, .modulex-hm *::before, .modulex-hm *::after { animation: none !important; transition: none !important; transform: none !important; }
+  }
+</style>

@@ -1,0 +1,39 @@
+{
+  "id": "e154rq026d",
+  "name": {
+    "tr": "Koleksiyonlar",
+    "en": "Collections",
+    "ar": "المجموعات"
+  },
+  "description": {
+    "tr": "Ziynet ve yatırım altını, alyans, pırlanta, set ve gümüş: ayar, gram ve işçilik bilgisiyle.",
+    "en": "Gold coins, bullion, wedding bands, diamonds, sets and silver with karat, weight and labour details.",
+    "ar": "ليرات ذهبية وسبائك ودبل وألماس وأطقم وفضة مع العيار والوزن والمصنعية."
+  },
+  "keyword": {
+    "tr": "çeyrek altın, cumhuriyet altını, alyans, tektaş",
+    "en": "quarter gold coin, republic coin, wedding band, solitaire",
+    "ar": "ربع ليرة، ليرة الجمهورية، دبلة، سوليتير"
+  },
+  "path": "koleksiyonlar",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "t8jsuz"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Koleksiyonlar",
+    "en": "Collections",
+    "ar": "المجموعات"
+  },
+  "date": "2026-12-03T14:13:46.595Z",
+  "update": "2026-12-03T21:50:58.040Z"
+}

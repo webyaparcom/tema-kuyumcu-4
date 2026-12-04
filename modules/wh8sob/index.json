@@ -1,0 +1,41 @@
+{
+  "name": "Hizmet Manşet Dizin — kutusuz dev başlık satırları",
+  "description": "Kutu ve ikon olmadan satır başına bir hizmet: solda dev başlık bağlantısı, sağda açıklama, arada ince çizgi. Üzerine gelince başlık kayar ve vurgu rengini alır. Telefonda tek sütun. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+  "version": "1.0.0",
+  "icon": "web",
+  "category": "hizmet-grid",
+  "subCategory": "headline-index",
+  "tags": [
+    "hizmet",
+    "services",
+    "index",
+    "typography",
+    "rtl"
+  ],
+  "desing": {
+    "kimlik": "vitrin-hizmet",
+    "max": "1320px",
+    "zemin": "var(--mx-site-surface-2, #ebf1f7)",
+    "yazi": "var(--mx-site-text, #111318)",
+    "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 78%, var(--mx-site-surface-2, #ebf1f7))",
+    "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+    "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+    "baslik": {
+      "tr": "Başlığınızı yazın",
+      "en": "Write your headline",
+      "ar": "اكتب عنوانك"
+    },
+    "metin": ""
+  },
+  "data": [],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "desing/data",
+    "alanlar": {
+      "baslik": "dil sözlüğü (zorunlu)",
+      "metin": "dil sözlüğü",
+      "url": "iç/dış bağlantı"
+    }
+  }
+}

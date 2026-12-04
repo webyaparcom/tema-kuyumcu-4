@@ -1,0 +1,39 @@
+{
+  "id": "b80km0p7ul",
+  "name": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "description": {
+    "tr": "Mağaza ve ürün görselleri (temsilî).",
+    "en": "Store and product images (representative).",
+    "ar": "صور المتجر والمنتجات (تمثيلية)."
+  },
+  "keyword": {
+    "tr": "kuyumcu galeri",
+    "en": "jewellery gallery",
+    "ar": "معرض المجوهرات"
+  },
+  "path": "galeri",
+  "icon": "photo_library",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "cw7o2u"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "date": "2026-12-03T14:13:46.609Z",
+  "update": "2026-12-03T21:50:58.047Z"
+}
