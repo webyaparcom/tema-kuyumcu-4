@@ -1,0 +1,163 @@
+{
+  "data": [
+    {
+      "name": {
+        "tr": "Kurumsal",
+        "en": "Corporate",
+        "ar": "الشركة"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 0,
+      "icon": "apartment",
+      "desing": {
+        "header": [],
+        "body": [
+          "s52un2",
+          "k29pob"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "1987'den beri Ankara'da dört şubeli kurumsal kuyumculuk (kurgusal).",
+        "en": "Corporate jewellery retail with four branches in Ankara since 1987 (fictional).",
+        "ar": "صياغة مؤسسية بأربعة فروع في أنقرة منذ 1987 (افتراضي)."
+      }
+    },
+    {
+      "id": "e154rq026d",
+      "name": {
+        "tr": "Koleksiyonlar",
+        "en": "Collections",
+        "ar": "المجموعات"
+      },
+      "description": {
+        "tr": "Ziynet ve yatırım altını, alyans, pırlanta, set ve gümüş: ayar, gram ve işçilik bilgisiyle.",
+        "en": "Gold coins, bullion, wedding bands, diamonds, sets and silver with karat, weight and labour details.",
+        "ar": "ليرات ذهبية وسبائك ودبل وألماس وأطقم وفضة مع العيار والوزن والمصنعية."
+      },
+      "path": "koleksiyonlar",
+      "icon": "diamond",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "t8jsuz"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "hdyao1ogoq",
+      "name": {
+        "tr": "Hizmetler",
+        "en": "Services",
+        "ar": "خدماتنا"
+      },
+      "description": {
+        "tr": "Takı tamiri ve parlatma, aynı gün ölçü ayarı, özel tasarım ve kurumsal hediye, altın alım-satım.",
+        "en": "Jewellery repair and polishing, same-day resizing, custom design and corporate gifts, gold trading.",
+        "ar": "تصليح المجوهرات وتلميعها، تعديل المقاس في نفس اليوم، التصميم الخاص وهدايا الشركات، تجارة الذهب."
+      },
+      "path": "hizmetler",
+      "icon": "build",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "wh8sob",
+          "k29pob"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "b80km0p7ul",
+      "name": {
+        "tr": "Galeri",
+        "en": "Gallery",
+        "ar": "المعرض"
+      },
+      "description": {
+        "tr": "Mağaza ve ürün görselleri (temsilî).",
+        "en": "Store and product images (representative).",
+        "ar": "صور المتجر والمنتجات (تمثيلية)."
+      },
+      "path": "galeri",
+      "icon": "photo_library",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "cw7o2u"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "aj0ivwnek5",
+      "name": {
+        "tr": "Altın Alım-Satım",
+        "en": "Buy & Sell Gold",
+        "ar": "بيع وشراء الذهب"
+      },
+      "description": {
+        "tr": "Ziynet, gram ve hurda altın alım-satımı: önünüzde tartım, ayar ölçümü ve yazılı fiş.",
+        "en": "Buying and selling gold coins, bars and scrap: weighing in front of you, assay and a written slip.",
+        "ar": "شراء وبيع الليرات والسبائك والذهب الكسر: وزن أمامك وفحص العيار وإيصال مكتوب."
+      },
+      "path": "altin-alim-satim",
+      "icon": "balance",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "nh7xca",
+          "s52un2"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 5,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "q0hviq",
+          "k8mp01"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Dört şubenin adresi, telefonları ve iletişim formu.",
+        "en": "Addresses, phone numbers and contact form for the four branches.",
+        "ar": "عناوين الفروع الأربعة وأرقامها ونموذج التواصل."
+      }
+    }
+  ],
+  "desc": []
+}

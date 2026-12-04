@@ -1,0 +1,40 @@
+{
+  "id": "aj0ivwnek5",
+  "name": {
+    "tr": "Altın Alım-Satım",
+    "en": "Buy & Sell Gold",
+    "ar": "بيع وشراء الذهب"
+  },
+  "description": {
+    "tr": "Ziynet, gram ve hurda altın alım-satımı: önünüzde tartım, ayar ölçümü ve yazılı fiş.",
+    "en": "Buying and selling gold coins, bars and scrap: weighing in front of you, assay and a written slip.",
+    "ar": "شراء وبيع الليرات والسبائك والذهب الكسر: وزن أمامك وفحص العيار وإيصال مكتوب."
+  },
+  "keyword": {
+    "tr": "altın bozdurma, hurda altın, altın alım satım Ankara",
+    "en": "sell gold, scrap gold, gold trading Ankara",
+    "ar": "بيع الذهب، الذهب الكسر، تجارة الذهب أنقرة"
+  },
+  "path": "altin-alim-satim",
+  "icon": "balance",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "nh7xca",
+      "s52un2"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Altın Alım-Satım",
+    "en": "Buy & Sell Gold",
+    "ar": "بيع وشراء الذهب"
+  },
+  "date": "2026-12-03T14:13:46.615Z",
+  "update": "2026-12-03T21:50:58.051Z"
+}

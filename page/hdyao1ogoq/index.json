@@ -1,0 +1,40 @@
+{
+  "id": "hdyao1ogoq",
+  "name": {
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "خدماتنا"
+  },
+  "description": {
+    "tr": "Takı tamiri ve parlatma, aynı gün ölçü ayarı, özel tasarım ve kurumsal hediye, altın alım-satım.",
+    "en": "Jewellery repair and polishing, same-day resizing, custom design and corporate gifts, gold trading.",
+    "ar": "تصليح المجوهرات وتلميعها، تعديل المقاس في نفس اليوم، التصميم الخاص وهدايا الشركات، تجارة الذهب."
+  },
+  "keyword": {
+    "tr": "takı tamiri, ölçü ayarı, özel tasarım, kurumsal hediye",
+    "en": "jewellery repair, resizing, custom design, corporate gifts",
+    "ar": "تصليح المجوهرات، تعديل المقاس، تصميم خاص، هدايا الشركات"
+  },
+  "path": "hizmetler",
+  "icon": "build",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "wh8sob",
+      "k29pob"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "خدماتنا"
+  },
+  "date": "2026-12-03T14:13:46.602Z",
+  "update": "2026-12-03T21:50:58.044Z"
+}

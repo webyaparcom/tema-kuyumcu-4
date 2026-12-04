@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "Kurumsal",
+    "en": "Corporate",
+    "ar": "الشركة"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 0,
+  "icon": "apartment",
+  "desing": {
+    "header": [],
+    "body": [
+      "s52un2",
+      "k29pob"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "1987'den beri Ankara'da dört şubeli kurumsal kuyumculuk (kurgusal).",
+    "en": "Corporate jewellery retail with four branches in Ankara since 1987 (fictional).",
+    "ar": "صياغة مؤسسية بأربعة فروع في أنقرة منذ 1987 (افتراضي)."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Kurumsal",
+    "en": "Corporate",
+    "ar": "الشركة"
+  },
+  "keyword": {
+    "tr": "Ankara kuyumcu, Kızılay kuyumcu, kurumsal hediye",
+    "en": "Ankara jeweller, Kizilay, corporate gifts",
+    "ar": "صائغ أنقرة، كيزيلاي، هدايا الشركات"
+  },
+  "text": {},
+  "update": "2026-12-03T21:50:58.036Z",
+  "date": "2026-10-30"
+}

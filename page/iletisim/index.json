@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "status": "play",
+  "category": "",
+  "id": "iletisim",
+  "url": "",
+  "path": "iletisim",
+  "index": 5,
+  "icon": "call",
+  "desing": {
+    "header": [],
+    "body": [
+      "q0hviq",
+      "k8mp01"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Dört şubenin adresi, telefonları ve iletişim formu.",
+    "en": "Addresses, phone numbers and contact form for the four branches.",
+    "ar": "عناوين الفروع الأربعة وأرقامها ونموذج التواصل."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "keyword": {
+    "tr": "iletişim, şube, Ankara kuyumcu",
+    "en": "contact, branches, Ankara jeweller",
+    "ar": "اتصال، فروع، صائغ أنقرة"
+  },
+  "text": {},
+  "update": "2026-12-03T21:50:58.054Z",
+  "date": "2026-10-30"
+}

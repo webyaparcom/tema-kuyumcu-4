@@ -1,0 +1,63 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Atlas Kuyumculuk: Ankara Kızılay merkezli dört şubede altın alım-satım, takı tamiri, ölçü ayarı, özel tasarım ve kurumsal hediye. Demo site, içerik kurgusaldır.",
+    "en": "Atlas Kuyumculuk: gold trading, jewellery repair, resizing, custom design and corporate gifts in four branches centred on Kizilay, Ankara. Demo site, fictional content.",
+    "ar": "Atlas Kuyumculuk: تجارة الذهب وتصليح المجوهرات وتعديل المقاس والتصميم الخاص وهدايا الشركات في أربعة فروع مركزها كيزيلاي بأنقرة. موقع تجريبي ومحتوى افتراضي."
+  },
+  "keyword": {
+    "tr": "kuyumcu Ankara, Kızılay kuyumcu, altın alım satım, takı tamiri, kurumsal hediye",
+    "en": "jeweller Ankara, Kizilay, gold trading, jewellery repair, corporate gifts",
+    "ar": "صائغ أنقرة، كيزيلاي، تجارة الذهب، تصليح المجوهرات، هدايا الشركات"
+  },
+  "category": "Kurumsal",
+  "name": "Atlas Kuyumculuk",
+  "domain": "kuyumcu-4.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "heading": "dm-serif-display",
+    "body": "open-sans",
+    "ar": {
+      "heading": "rubik",
+      "body": "rubik"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#1C3A70",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "4px",
+    "--mx-radius-md": "6px",
+    "--mx-radius-lg": "8px",
+    "--mx-radius-xl": "11px"
+  },
+  "icon": "icon.png",
+  "phone": "+90 312 555 40 40",
+  "email": "iletisim@atlaskuyum.example",
+  "address": {
+    "tr": "Atatürk Bulvarı No: 88, Kızılay, Çankaya / Ankara (kurgusal adres)",
+    "en": "88 Ataturk Boulevard, Kizilay, Cankaya / Ankara (fictional address)",
+    "ar": "جادة أتاتورك رقم 88، كيزيلاي، تشانكايا / أنقرة (عنوان افتراضي)"
+  },
+  "city": "Ankara",
+  "country": "TR"
+}
