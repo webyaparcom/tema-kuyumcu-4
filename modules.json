@@ -1545,9 +1545,9 @@
           "ar": "من الليرات الذهبية إلى الألماس، ذهب بالجملة والتجزئة"
         },
         "metin": {
-          "tr": "Atlas Kuyumculuk; altın alım-satım, tamir, ölçü ayarı ve özel tasarım ile kurumsal hediyede dört şubeyle yanınızda. Demo site: firma, şubeler, referanslar ve ürünler kurgusaldır; görseller temsilîdir.",
-          "en": "Atlas Kuyumculuk serves you in four branches for gold trading, repair, resizing, custom design and corporate gifts. Demo site: the company, branches, references and products are fictional; images are representative.",
-          "ar": "Atlas Kuyumculuk في أربعة فروع لتجارة الذهب والتصليح وتعديل المقاس والتصميم الخاص وهدايا الشركات. موقع تجريبي: الشركة والفروع والمراجع والمنتجات افتراضية، والصور تمثيلية."
+          "tr": "Cevdet Mücevherat; altın alım-satım, tamir, ölçü ayarı ve özel tasarım ile kurumsal hediyede dört şubeyle yanınızda. Demo site: firma, şubeler, referanslar ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Cevdet Mücevherat serves you in four branches for gold trading, repair, resizing, custom design and corporate gifts. Demo site: the company, branches, references and products are fictional; images are representative.",
+          "ar": "Cevdet Mücevherat في أربعة فروع لتجارة الذهب والتصليح وتعديل المقاس والتصميم الخاص وهدايا الشركات. موقع تجريبي: الشركة والفروع والمراجع والمنتجات افتراضية، والصور تمثيلية."
         },
         "img": "kuyumcu-magaza-ici.webp",
         "img2": "",
@@ -2860,9 +2860,9 @@
         "haritaUrl": "",
         "haritaGomme": "",
         "waMesaj": {
-          "tr": "Merhaba, Atlas Kuyumculuk'tan bilgi almak istiyorum.",
-          "en": "Hello, I would like information from Atlas Kuyumculuk.",
-          "ar": "مرحبًا، أودّ الاستفسار من Atlas Kuyumculuk."
+          "tr": "Merhaba, Cevdet Mücevherat'tan bilgi almak istiyorum.",
+          "en": "Hello, I would like information from Cevdet Mücevherat.",
+          "ar": "مرحبًا، أودّ الاستفسار من Cevdet Mücevherat."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -3015,9 +3015,9 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Atlas Kuyumculuk: 1987'den beri Ankara'da toptan ve perakende altın, kurumsal hediye ve özel üretim; dört şube. Demo site: firma, şubeler, referanslar ve ürünler kurgusaldır; görseller temsilîdir.",
-          "en": "Atlas Kuyumculuk: wholesale and retail gold, corporate gifts and custom production in Ankara since 1987; four branches. Demo site: the company, branches, references and products are fictional; images are representative.",
-          "ar": "Atlas Kuyumculuk: ذهب بالجملة والتجزئة وهدايا للشركات وتصنيع خاص في أنقرة منذ 1987؛ أربعة فروع. موقع تجريبي: الشركة والفروع والمراجع والمنتجات افتراضية، والصور تمثيلية."
+          "tr": "Cevdet Mücevherat: 1987'den beri Ankara'da toptan ve perakende altın, kurumsal hediye ve özel üretim; dört şube. Demo site: firma, şubeler, referanslar ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Cevdet Mücevherat: wholesale and retail gold, corporate gifts and custom production in Ankara since 1987; four branches. Demo site: the company, branches, references and products are fictional; images are representative.",
+          "ar": "Cevdet Mücevherat: ذهب بالجملة والتجزئة وهدايا للشركات وتصنيع خاص في أنقرة منذ 1987؛ أربعة فروع. موقع تجريبي: الشركة والفروع والمراجع والمنتجات افتراضية، والصور تمثيلية."
         },
         "tel": "+90 312 555 40 40",
         "eposta": "iletisim@atlaskuyum.example",
