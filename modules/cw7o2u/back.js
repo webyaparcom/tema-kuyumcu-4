@@ -1,5 +1,5 @@
 /* galeri-petek — Galeri Petek — iç içe geçen altıgen kovan (16 Kas 2026 · mcp:webmaker/20261116-181132-t332 · D17).
-   Görseller altıgen kırpılır ve bal peteği gibi birbirine geçer: masaüstünde 4–3, mobilde 2–3 dizilen satırlar yarım altıgen kayar, eksik son satır ortalanır. Her altıgenin altında ad + kategori etiketi; üzerine gelince altıgen büyür, ardında vurgu renkli kenar belirir. Container query ile ölçeklenir.
+   Görseller altıgen kırpılır ve bal peteği gibi birbirine geçer: masaüstünde 4–3 (eksik kalan sayıda 3–2–3 gibi ortalı plan; son satır hiç tek hücre kalmaz), mobilde 2–3 dizilen satırlar yarım altıgen kayar, eksik son satır ortalanır. Her altıgenin altında ad + kategori etiketi; üzerine gelince altıgen büyür, ardında vurgu renkli kenar belirir. Container query ile ölçeklenir.
    Üretici: scripts/modul-fabrika (aile galeri) — elle düzenleme yerine tanımı değiştirip yeniden üret.
    Veri: data: [{ img, baslik?, alt?, metin?, kat?, url?, w?, h?, kucuk? }] — metinler dil sözlüğü; kategori adları desing `cats: [{ id, name }]`; görseli de adı da olmayan satır atlanır. */
 const P = "modulex-galeri-petek";
@@ -92,12 +92,34 @@ const mH = (k, s) => (k.metin ? `<p class="${P}-${s || "kmetin"}">${satirlar(k.m
 const kH = (k, s) => (k.katAd ? `<p class="${P}-${s || "kat"}">${esc(k.katAd)}</p>` : "");
 const okH = () => `<div class="${P}-kontrol"><button type="button" class="${P}-ok" data-ray="geri" aria-label="@previous@"><span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_back</span></button><button type="button" class="${P}-ok" data-ray="ileri" aria-label="@next@"><span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></button></div>`;
 /* --- modül: galeri-petek --- */
+/* masaüstü satır planı (8 sütun, hücre 2 sütun): ardışık satırlar yarım hücre kayar → satır paritesi dönüşür.
+   A satırı tek sütunlarda (4 hücre 1·3·5·7 ya da ortalı 2 hücre 3·5), B satırı çift sütunlarda (3 hücre 2·4·6, simetrik 2 hücre 2·6,
+   ortalı 1 hücre 4). En az satır + son satır asla tek hücre değil (n>1) + eksik satır hep ortalı/simetrik (1.0.1, 7 Ara 2026). */
+const PETEK_YUVA = { A: { 4: [1, 3, 5, 7], 2: [3, 5] }, B: { 3: [2, 4, 6], 2: [2, 6], 1: [4] } };
+const petekPlan = (n) => {
+  const not = new Map();
+  const en = (kalan, par) => {
+    if (!kalan) return { puan: 0, satir: [] };
+    const anahtar = kalan + par;
+    if (not.has(anahtar)) return not.get(anahtar);
+    let iyi = null;
+    for (const k of Object.keys(PETEK_YUVA[par]).map(Number).sort((a, b) => b - a)) {
+      if (k > kalan) continue;
+      const alt = en(kalan - k, par === "A" ? "B" : "A");
+      if (!alt) continue;
+      const ceza = 10 + (k === 1 && n > 1 ? 100 : 0) + (par === "B" && k === 2 ? 4 : 0) + (k < (par === "A" ? 4 : 3) && kalan > k ? 3 : 0);
+      if (!iyi || alt.puan + ceza < iyi.puan) iyi = { puan: alt.puan + ceza, satir: [PETEK_YUVA[par][k]].concat(alt.satir) };
+    }
+    not.set(anahtar, iyi);
+    return iyi;
+  };
+  const a = en(n, "A"), b = en(n, "B");
+  const sec = !b || (a && a.puan <= b.puan + 1) ? a : b;
+  return sec ? [].concat(...sec.satir) : [];
+};
+const petekSutun = petekPlan(kayitlar.length);
 const kart = (k, i, n) => {
-    const r7 = n % 7;
-    const b7 = n - r7;
-    let d = 0;
-    if ((r7 === 1 || r7 === 2) && i === b7) d = 3;
-    if (r7 === 5 && i === b7 + 4) d = 4;
+    const d = petekSutun[i] || 0;
     const m = n % 5 === 3 && i === n - 1 ? 3 : 0;
     const st = [d ? `--d: ${d}` : "", m ? `--m: ${m}` : ""].filter(Boolean).join("; ");
     return `<li class="${P}-hucre${d ? ` ${P}-hucre--d` : ""}${m ? ` ${P}-hucre--m` : ""}"${st ? ` style="${st}"` : ""}><div class="${P}-alti">${gH(k)}</div><div class="${P}-etiket">${bH(k)}${kH(k)}</div></li>`;
